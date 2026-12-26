@@ -1,5 +1,7 @@
 # CV Preprocessing Explorer
 
+Live Demo: [cv-preprocessing-explorer.streamlit.app](https://cv-preprocessing-explorer.streamlit.app)
+
 An interactive web app built with **Streamlit** and **OpenCV** for exploring computer vision preprocessing and augmentation techniques in real time.
 
 ## Features
